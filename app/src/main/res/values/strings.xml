@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Hey Jude</string>
+    <string name="screen_agent_description">Lets your Assistant read the screen and tap, type and scroll in other apps when you ask it to (for example sending a WhatsApp message or posting a story). It only acts when you give it a command.</string>
+</resources>
