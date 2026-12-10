@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.png" width="160" alt="Hey Jude logo"></p>
+
 # Hey Jude
 
 A personal, hands-free voice assistant for Android. Say the wake word (default "Gang", changeable in
@@ -28,5 +30,6 @@ Replies come in English or Hindi.
 
 The app writes `diag.log` to `/sdcard/Android/data/com.personal.assistant/files/`
 (`adb pull` it). `tools/wake_tune.py` mirrors the wake-word matcher in Python for tuning on a PC.
+`tools/make_icon.py` draws the logo and app icon (the orb from `ui/Reactor.kt`).
 
 Personal project, not on the Play Store.
